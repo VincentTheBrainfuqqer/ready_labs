@@ -1,0 +1,4 @@
+/mnt/data/lab-01-string-standalone/build/CMakeFiles/StringLib.dir
+/mnt/data/lab-01-string-standalone/build/CMakeFiles/StringDemo.dir
+/mnt/data/lab-01-string-standalone/build/CMakeFiles/edit_cache.dir
+/mnt/data/lab-01-string-standalone/build/CMakeFiles/rebuild_cache.dir

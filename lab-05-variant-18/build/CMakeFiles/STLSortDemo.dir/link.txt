@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/STLSortDemo.dir/link.d CMakeFiles/STLSortDemo.dir/main.cpp.o CMakeFiles/STLSortDemo.dir/car.cpp.o -o STLSortDemo

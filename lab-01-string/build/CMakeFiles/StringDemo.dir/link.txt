@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/StringDemo.dir/link.d CMakeFiles/StringDemo.dir/main.cpp.o -o StringDemo  libStringLib.a

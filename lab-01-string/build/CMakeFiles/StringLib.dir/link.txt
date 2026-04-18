@@ -1,0 +1,2 @@
+/usr/bin/ar qc libStringLib.a CMakeFiles/StringLib.dir/string.cpp.o
+/usr/bin/ranlib libStringLib.a

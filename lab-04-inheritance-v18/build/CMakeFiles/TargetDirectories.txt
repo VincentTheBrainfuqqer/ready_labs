@@ -1,0 +1,3 @@
+/mnt/data/lab_04_inheritance_variant_18/build/CMakeFiles/InhDemo.dir
+/mnt/data/lab_04_inheritance_variant_18/build/CMakeFiles/edit_cache.dir
+/mnt/data/lab_04_inheritance_variant_18/build/CMakeFiles/rebuild_cache.dir
